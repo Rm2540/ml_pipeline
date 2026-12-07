@@ -1,0 +1,35 @@
+artifact_path: mlflow-artifacts:/0/models/m-0237d0ffa92748ed9e05097519865401/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.15.2
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.1
+    skops_trusted_types:
+    - sklearn.tree._tree.Tree
+is_signature_from_type_hint: false
+mlflow_version: 3.18.0
+model_id: m-0237d0ffa92748ed9e05097519865401
+model_size_bytes: 4135704
+model_uuid: m-0237d0ffa92748ed9e05097519865401
+prompts: null
+run_id: 3e3853fc90f34e67892775046e702585
+signature:
+  inputs: '[{"type": "long", "name": "Pregnancies", "required": true}, {"type": "long",
+    "name": "Glucose", "required": true}, {"type": "long", "name": "BloodPressure",
+    "required": true}, {"type": "long", "name": "SkinThickness", "required": true},
+    {"type": "long", "name": "Insulin", "required": true}, {"type": "double", "name":
+    "BMI", "required": true}, {"type": "double", "name": "DiabetesPedigreeFunction",
+    "required": true}, {"type": "long", "name": "Age", "required": true}]'
+  outputs: '[{"type": "long", "name": "Outcome", "required": true}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-12-06 11:07:47.575569'
