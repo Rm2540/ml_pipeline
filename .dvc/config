@@ -1,0 +1,6 @@
+[core]
+    remote = storage
+['remote "origin"']
+    url = https://drive.google.com/drive/folders/1_FNXViVp0AYlaOsDTXXc32sEW3CHZ90v
+['remote "storage"']
+    url = gdrive://1_FNXViVp0AYlaOsDTXXc32sEW3CHZ90v

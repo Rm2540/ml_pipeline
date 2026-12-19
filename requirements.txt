@@ -1,0 +1,9 @@
+dagshub
+dvc
+mlflow
+dvc-s3
+pandas
+numpy
+pyyaml
+scikit-learn
+pickle
